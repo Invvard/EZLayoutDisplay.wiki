@@ -1,0 +1,1 @@
+Copyright (c) 2014-2015 [Invvard](http://invvard-dev.com)
