@@ -23,3 +23,5 @@ Follow those steps to add the verbose logs starting parameter :
 8. Apply and close the properties window.
 
 You're all setup. Now, just start the app by double clicking on the shortcut and you'll be good to go !
+## Archives
+Logs are on a 7-day log roll. That means every log file older than 7 days will be archived in the subfolder /logs/archived. If you need to free some space, you can safely delete this 
